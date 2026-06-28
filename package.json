@@ -1,0 +1,55 @@
+{
+  "name": "petekp",
+  "version": "0.1.0",
+  "description": "Pete Petrash — a terminal portfolio. Run: npx petekp",
+  "type": "module",
+  "bin": {
+    "petekp": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.tsx",
+    "build": "tsup",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx test/smoke.tsx",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "portfolio",
+    "cli",
+    "terminal",
+    "npx",
+    "ink",
+    "resume"
+  ],
+  "author": "Pete Petrash (https://pete.design)",
+  "homepage": "https://pete.design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/petekp/petekp-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/petekp/petekp-cli/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ink": "^5.1.0",
+    "ink-gradient": "^3.0.0",
+    "ink-link": "^4.1.0",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.12",
+    "ink-testing-library": "^4.0.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
