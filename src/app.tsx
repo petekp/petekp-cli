@@ -59,7 +59,7 @@ export function StaticView() {
 
   return (
     <Box flexDirection="column" padding={1} gap={1}>
-      <Hero />
+      <Hero animate={false} />
       {NAV.map((item) => (
         <Section key={item.id} id={item.id} />
       ))}
