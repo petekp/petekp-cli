@@ -41,7 +41,9 @@ function Work() {
           <Text color={theme.text}>{p.description}</Text>
           {p.url ? (
             <Link url={p.url}>
-              <Text color={theme.accentAlt}>{p.url.replace(/^https?:\/\//, '')}</Text>
+              <Text color={theme.accentAlt} underline>
+                {p.url.replace(/^https?:\/\//, '')}
+              </Text>
             </Link>
           ) : null}
         </Box>
@@ -81,7 +83,9 @@ function Contact() {
               <Text color={theme.muted}>{c.label}</Text>
             </Box>
             <Link url={c.url}>
-              <Text color={theme.accentAlt}>{c.value}</Text>
+              <Text color={theme.accentAlt} underline>
+                {c.value}
+              </Text>
             </Link>
           </Box>
         ))}

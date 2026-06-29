@@ -53,19 +53,10 @@ export default function Hero({ animate = true }: { animate?: boolean }) {
 
   return (
     <Box flexDirection="column">
-      <Box
-        alignSelf="flex-start"
-        borderStyle="double"
-        borderColor={theme.accent}
-        paddingX={2}
-      >
-        <Gradient colors={theme.gradient}>
-          <Text bold>{display}</Text>
-        </Gradient>
-      </Box>
-      <Box paddingLeft={1}>
-        <Text color={theme.accentAlt}>{content.tagline}</Text>
-      </Box>
+      <Gradient colors={theme.gradient}>
+        <Text bold>{display}</Text>
+      </Gradient>
+      <Text color={theme.accentAlt}>{content.tagline}</Text>
     </Box>
   )
 }

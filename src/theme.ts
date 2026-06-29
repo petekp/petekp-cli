@@ -1,18 +1,18 @@
 /**
- * Visual theme. Tweak these to re-skin the whole portfolio.
- * `gradient` feeds <Gradient colors={...}> for the hero + accents.
+ * Visual theme — grayscale. Tweak these to re-skin the whole portfolio.
+ * `gradient` feeds <Gradient colors={...}> for the hero wordmark.
+ * Hierarchy is carried by brightness + bold (no hue): accent → text → accentAlt → muted.
  */
 export const theme = {
-  /** Left-to-right gradient stops (pink → purple → blue → cyan). */
-  gradient: ['#F72585', '#B5179E', '#7209B7', '#4361EE', '#4CC9F0'] as string[],
+  /** Grayscale gradient stops (bright → dim), left-to-right across the name. */
+  gradient: ['#FFFFFF', '#B5B5B5', '#707070'] as string[],
 
-  /** Primary accent (selected item, link values). */
-  accent: 'magenta',
-  /** Secondary accent (labels, section titles). */
-  accentAlt: 'cyan',
-
-  /** De-emphasized text (hints, metadata, unselected items). */
-  muted: 'gray',
+  /** Emphasis — names, role titles, selected menu item (pair with bold). */
+  accent: '#FFFFFF',
+  /** Secondary — section headers, tagline, links. */
+  accentAlt: '#9A9A9A',
+  /** De-emphasized — years, periods, unselected menu items. */
+  muted: '#6B6B6B',
   /** Body text. */
-  text: 'white',
+  text: '#CFCFCF',
 }
