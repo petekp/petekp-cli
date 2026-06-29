@@ -4,7 +4,7 @@
   "description": "Pete Petrash — a terminal portfolio. Run: npx petekp",
   "type": "module",
   "bin": {
-    "petekp": "./dist/cli.js"
+    "petekp": "dist/cli.js"
   },
   "files": [
     "dist"
